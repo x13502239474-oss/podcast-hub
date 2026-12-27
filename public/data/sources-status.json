@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:53:55.479Z",
+  "updatedAt": "2026-12-27T06:46:33.192Z",
   "sources": [
     {
       "id": "source-apple-top",
@@ -8,9 +8,20 @@
       "url": "https://itunes.apple.com/cn/rss/toppodcasts/limit=50/json",
       "status": "ok",
       "itemCount": 50,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "官方公开 RSS JSON 接口，直连有效"
+    },
+    {
+      "id": "rss-sv101",
+      "name": "硅谷101",
+      "platform": "rss",
+      "url": "https://feeds.fireside.fm/sv101/rss",
+      "status": "ok",
+      "itemCount": 12,
+      "updatedAt": "2026-12-27T06:46:33.192Z",
+      "error": null,
+      "note": "硅谷101 官方 Fireside RSS"
     },
     {
       "id": "rss-latetalk",
@@ -19,7 +30,7 @@
       "url": "https://feeds.fireside.fm/latetalk/rss",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "晚点聊 LateTalk 官方 Fireside RSS"
     },
@@ -30,20 +41,9 @@
       "url": "https://feeds.fireside.fm/guiguzaozhidao/rss",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "What’s Next｜科技早知道 官方 RSS"
-    },
-    {
-      "id": "rss-sv101",
-      "name": "硅谷101",
-      "platform": "rss",
-      "url": "https://feeds.fireside.fm/sv101/rss",
-      "status": "ok",
-      "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
-      "error": null,
-      "note": "硅谷101 官方 Fireside RSS"
     },
     {
       "id": "rss-daopub",
@@ -52,7 +52,7 @@
       "url": "https://feeds.daopub.com/all.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "津津乐道播客网络官方公开 RSS"
     },
@@ -63,7 +63,7 @@
       "url": "https://www.ximalaya.com/album/24811590.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "独立开发者 • 生存指南（喜马拉雅公开专辑 RSS）"
     },
@@ -74,7 +74,7 @@
       "url": "https://www.ximalaya.com/album/74797134.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "搞钱女孩（喜马拉雅公开专辑 RSS）"
     },
@@ -85,7 +85,7 @@
       "url": "https://www.ximalaya.com/album/46587439.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "商业就是这样（喜马拉雅公开专辑 RSS）"
     },
@@ -96,20 +96,9 @@
       "url": "https://www.ximalaya.com/album/51076156.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "声动早咖啡（喜马拉雅公开专辑 RSS）"
-    },
-    {
-      "id": "xmly-43692352",
-      "name": "IndieHackers 独立开发者",
-      "platform": "ximalaya",
-      "url": "https://www.ximalaya.com/album/43692352.xml",
-      "status": "ok",
-      "itemCount": 5,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
-      "error": null,
-      "note": "IndieHackers 独立开发者（喜马拉雅公开专辑 RSS）"
     },
     {
       "id": "xmly-12817863",
@@ -118,9 +107,20 @@
       "url": "https://www.ximalaya.com/album/12817863.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "忽左忽右（喜马拉雅公开专辑 RSS）"
+    },
+    {
+      "id": "xmly-43692352",
+      "name": "IndieHackers 独立开发者",
+      "platform": "ximalaya",
+      "url": "https://www.ximalaya.com/album/43692352.xml",
+      "status": "ok",
+      "itemCount": 5,
+      "updatedAt": "2026-12-27T06:46:33.192Z",
+      "error": null,
+      "note": "IndieHackers 独立开发者（喜马拉雅公开专辑 RSS）"
     },
     {
       "id": "xmly-41153937",
@@ -129,7 +129,7 @@
       "url": "https://www.ximalaya.com/album/41153937.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "东腔西调（喜马拉雅公开专辑 RSS）"
     },
@@ -140,7 +140,7 @@
       "url": "https://feeds.storyfm.cn/storyfm.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "故事FM 官方公开 RSS"
     },
@@ -151,7 +151,7 @@
       "url": "https://podcast.weareones.com/feed/audio.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "迟早更新 官方公开 RSS"
     },
@@ -162,20 +162,9 @@
       "url": "https://www.ximalaya.com/album/267217.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "傻瓜经济学（喜马拉雅公开专辑 RSS）"
-    },
-    {
-      "id": "xmly-131102808",
-      "name": "说唱风格全解｜一口气读懂所有嘻哈风格",
-      "platform": "ximalaya",
-      "url": "https://www.ximalaya.com/album/131102808.xml",
-      "status": "ok",
-      "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
-      "error": null,
-      "note": "说唱风格全解（喜马拉雅公开专辑 RSS）"
     },
     {
       "id": "xmly-342872",
@@ -184,31 +173,20 @@
       "url": "https://www.ximalaya.com/album/342872.xml",
       "status": "ok",
       "itemCount": 9,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "每天学点经济学（喜马拉雅公开专辑 RSS）"
     },
     {
-      "id": "xmly-39304323",
-      "name": "足球咖啡馆 Football Café Podcast",
+      "id": "xmly-131102808",
+      "name": "说唱风格全解｜一口气读懂所有嘻哈风格",
       "platform": "ximalaya",
-      "url": "https://www.ximalaya.com/album/39304323.xml",
+      "url": "https://www.ximalaya.com/album/131102808.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
-      "note": "足球咖啡馆（喜马拉雅公开专辑 RSS）"
-    },
-    {
-      "id": "xmly-51554220",
-      "name": "英超无双丨英超20队球迷共同的播客节目",
-      "platform": "ximalaya",
-      "url": "https://www.ximalaya.com/album/51554220.xml",
-      "status": "ok",
-      "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
-      "error": null,
-      "note": "英超无双（喜马拉雅公开专辑 RSS）"
+      "note": "说唱风格全解（喜马拉雅公开专辑 RSS）"
     },
     {
       "id": "xmly-18067043",
@@ -217,9 +195,20 @@
       "url": "https://www.ximalaya.com/album/18067043.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "歪果 · 新说唱（喜马拉雅公开专辑 RSS）"
+    },
+    {
+      "id": "xmly-39304323",
+      "name": "足球咖啡馆 Football Café Podcast",
+      "platform": "ximalaya",
+      "url": "https://www.ximalaya.com/album/39304323.xml",
+      "status": "ok",
+      "itemCount": 12,
+      "updatedAt": "2026-12-27T06:46:33.192Z",
+      "error": null,
+      "note": "足球咖啡馆（喜马拉雅公开专辑 RSS）"
     },
     {
       "id": "xmly-5618761",
@@ -228,20 +217,20 @@
       "url": "https://www.ximalaya.com/album/5618761.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "硬核说（喜马拉雅公开专辑 RSS）"
     },
     {
-      "id": "xmly-69512024",
-      "name": "懂点心理学《人性的弱点》",
+      "id": "xmly-51554220",
+      "name": "英超无双丨英超20队球迷共同的播客节目",
       "platform": "ximalaya",
-      "url": "https://www.ximalaya.com/album/69512024.xml",
+      "url": "https://www.ximalaya.com/album/51554220.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
-      "note": "懂点心理学（喜马拉雅公开专辑 RSS）"
+      "note": "英超无双（喜马拉雅公开专辑 RSS）"
     },
     {
       "id": "xmly-71532390",
@@ -250,7 +239,7 @@
       "url": "https://www.ximalaya.com/album/71532390.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "有关紧要 SomethingMatters（喜马拉雅公开专辑 RSS）"
     },
@@ -261,7 +250,7 @@
       "url": "https://www.ximalaya.com/album/119180702.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "格知读书（喜马拉雅公开专辑 RSS）"
     },
@@ -272,20 +261,20 @@
       "url": "https://www.ximalaya.com/album/46602128.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "高效磨耳朵英语听力（喜马拉雅公开专辑 RSS）"
     },
     {
-      "id": "lizhi-79929",
-      "name": "看电影，听音乐",
-      "platform": "lizhi",
-      "url": "https://rss.lizhi.fm/rss/79929.xml",
+      "id": "xmly-69512024",
+      "name": "懂点心理学《人性的弱点》",
+      "platform": "ximalaya",
+      "url": "https://www.ximalaya.com/album/69512024.xml",
       "status": "ok",
       "itemCount": 12,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
-      "note": "看电影，听音乐（荔枝FM 公开 RSS）"
+      "note": "懂点心理学（喜马拉雅公开专辑 RSS）"
     },
     {
       "id": "lizhi-75201303",
@@ -294,9 +283,20 @@
       "url": "https://rss.lizhi.fm/rss/75201303.xml",
       "status": "ok",
       "itemCount": 8,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "公共八卦 PublicAffairs（荔枝FM 公开 RSS）"
+    },
+    {
+      "id": "lizhi-79929",
+      "name": "看电影，听音乐",
+      "platform": "lizhi",
+      "url": "https://rss.lizhi.fm/rss/79929.xml",
+      "status": "ok",
+      "itemCount": 12,
+      "updatedAt": "2026-12-27T06:46:33.192Z",
+      "error": null,
+      "note": "看电影，听音乐（荔枝FM 公开 RSS）"
     },
     {
       "id": "source-xiaoyuzhou-directory",
@@ -305,7 +305,7 @@
       "url": "https://itunes.apple.com/lookup?id=1729552193,1700299886,1634356920,1559695855,1591595410,1678465783,1582119137,1680452998,1607724726&country=cn",
       "status": "ok",
       "itemCount": 9,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "feed.xyzfm.space 限制公开直接抓取，已保留公开元数据与原平台入口，支持粘贴单集链接导入"
     },
@@ -316,7 +316,7 @@
       "url": "https://www.dedao.cn/",
       "status": "partial",
       "itemCount": 2,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": null,
       "note": "未提供公开免鉴权播客 API，仅收录公开导览与原平台跳转入口，尊重付费权限"
     },
@@ -327,7 +327,7 @@
       "url": "https://open.ximalaya.com/",
       "status": "unconfigured",
       "itemCount": 0,
-      "updatedAt": "2026-12-26T17:53:55.479Z",
+      "updatedAt": "2026-12-27T06:46:33.192Z",
       "error": "未配置 XIMALAYA_APP_KEY / XIMALAYA_APP_SECRET（已通过喜马拉雅公开专辑 RSS 正常收录免费节目）",
       "note": "配置 GitHub Secrets 后可自动签名拉取免费点播榜单与时效播放地址"
     }
