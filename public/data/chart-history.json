@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:36:33.629Z",
+  "updatedAt": "2026-12-31T20:21:57.467Z",
   "snapshots": [
     {
       "date": "2026-12-31",
@@ -82,15 +82,6 @@
         },
         {
           "rank": 9,
-          "showId": "apple-1559695855",
-          "showTitle": "知行小酒馆",
-          "host": "有知有行",
-          "platform": "apple",
-          "category": "人工智能",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%9F%A5%E8%A1%8C%E5%B0%8F%E9%85%92%E9%A6%86/id1559695855?uo=2"
-        },
-        {
-          "rank": 10,
           "showId": "apple-1770731694",
           "showTitle": "重重电波",
           "host": "小烘、王王",
@@ -99,16 +90,16 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E9%87%8D%E9%87%8D%E7%94%B5%E6%B3%A2/id1770731694?uo=2"
         },
         {
-          "rank": 11,
-          "showId": "apple-1794422481",
-          "showTitle": "资讯早7点",
-          "host": "王子Wz",
+          "rank": 10,
+          "showId": "apple-1559695855",
+          "showTitle": "知行小酒馆",
+          "host": "有知有行",
           "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%B5%84%E8%AE%AF%E6%97%A97%E7%82%B9/id1794422481?uo=2"
+          "category": "人工智能",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%9F%A5%E8%A1%8C%E5%B0%8F%E9%85%92%E9%A6%86/id1559695855?uo=2"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "showId": "apple-1615939013",
           "showTitle": "半拿铁 | 商业沉浮录",
           "host": "潇磊&刘飞",
@@ -117,13 +108,22 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%8D%8A%E6%8B%BF%E9%93%81-%E5%95%86%E4%B8%9A%E6%B2%89%E6%B5%AE%E5%BD%95/id1615939013?uo=2"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "showId": "apple-1433530822",
           "showTitle": "无聊斋",
           "host": "教主_单口喜剧",
           "platform": "apple",
           "category": "社会观察",
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%97%A0%E8%81%8A%E6%96%8B/id1433530822?uo=2"
+        },
+        {
+          "rank": 13,
+          "showId": "apple-1794422481",
+          "showTitle": "资讯早7点",
+          "host": "王子Wz",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%B5%84%E8%AE%AF%E6%97%A97%E7%82%B9/id1794422481?uo=2"
         },
         {
           "rank": 14,
@@ -145,24 +145,6 @@
         },
         {
           "rank": 16,
-          "showId": "apple-1770713549",
-          "showTitle": "西西弗高速",
-          "host": "西西弗高速",
-          "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%A5%BF%E8%A5%BF%E5%BC%97%E9%AB%98%E9%80%9F/id1770713549?uo=2"
-        },
-        {
-          "rank": 17,
-          "showId": "apple-1482731836",
-          "showTitle": "文化有限",
-          "host": "文化有限",
-          "platform": "apple",
-          "category": "科技数码",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%96%87%E5%8C%96%E6%9C%89%E9%99%90/id1482731836?uo=2"
-        },
-        {
-          "rank": 18,
           "showId": "apple-1552904790",
           "showTitle": "商业就是这样",
           "host": "商业就是这样",
@@ -171,13 +153,31 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%95%86%E4%B8%9A%E5%B0%B1%E6%98%AF%E8%BF%99%E6%A0%B7/id1552904790?uo=2"
         },
         {
-          "rank": 19,
+          "rank": 17,
           "showId": "apple-1771248028",
           "showTitle": "不吱声",
           "host": "不吱声的三多",
           "platform": "apple",
           "category": "社会观察",
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%90%B1%E5%A3%B0/id1771248028?uo=2"
+        },
+        {
+          "rank": 18,
+          "showId": "apple-1770713549",
+          "showTitle": "西西弗高速",
+          "host": "西西弗高速",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%A5%BF%E8%A5%BF%E5%BC%97%E9%AB%98%E9%80%9F/id1770713549?uo=2"
+        },
+        {
+          "rank": 19,
+          "showId": "apple-1482731836",
+          "showTitle": "文化有限",
+          "host": "文化有限",
+          "platform": "apple",
+          "category": "科技数码",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%96%87%E5%8C%96%E6%9C%89%E9%99%90/id1482731836?uo=2"
         },
         {
           "rank": 20,
@@ -199,15 +199,6 @@
         },
         {
           "rank": 22,
-          "showId": "apple-1846847443",
-          "showTitle": "摸鱼早报",
-          "host": "夏昂",
-          "platform": "apple",
-          "category": "商业财经",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%91%B8%E9%B1%BC%E6%97%A9%E6%8A%A5/id1846847443?uo=2"
-        },
-        {
-          "rank": 23,
           "showId": "apple-1575323064",
           "showTitle": "正经叭叭",
           "host": "惊讶喜剧",
@@ -216,25 +207,7 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%AD%A3%E7%BB%8F%E5%8F%AD%E5%8F%AD/id1575323064?uo=2"
         },
         {
-          "rank": 24,
-          "showId": "apple-1493503146",
-          "showTitle": "忽左忽右",
-          "host": "JustPod",
-          "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%BF%BD%E5%B7%A6%E5%BF%BD%E5%8F%B3/id1493503146?uo=2"
-        },
-        {
-          "rank": 25,
-          "showId": "apple-1592646595",
-          "showTitle": "不开玩笑 Jokes Aside",
-          "host": "不开玩笑JokesAside",
-          "platform": "apple",
-          "category": "人物访谈",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%BC%80%E7%8E%A9%E7%AC%91-jokes-aside/id1592646595?uo=2"
-        },
-        {
-          "rank": 26,
+          "rank": 23,
           "showId": "apple-1809736974",
           "showTitle": "你，静不下来",
           "host": "李静",
@@ -243,16 +216,25 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%BD%A0-%E9%9D%99%E4%B8%8D%E4%B8%8B%E6%9D%A5/id1809736974?uo=2"
         },
         {
-          "rank": 27,
-          "showId": "apple-793040690",
-          "showTitle": "Round Table China",
-          "host": "China Plus",
+          "rank": 24,
+          "showId": "apple-1592646595",
+          "showTitle": "不开玩笑 Jokes Aside",
+          "host": "不开玩笑JokesAside",
           "platform": "apple",
-          "category": "人工智能",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/round-table-china/id793040690?uo=2"
+          "category": "人物访谈",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%BC%80%E7%8E%A9%E7%AC%91-jokes-aside/id1592646595?uo=2"
         },
         {
-          "rank": 28,
+          "rank": 25,
+          "showId": "apple-1493503146",
+          "showTitle": "忽左忽右",
+          "host": "JustPod",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%BF%BD%E5%B7%A6%E5%BF%BD%E5%8F%B3/id1493503146?uo=2"
+        },
+        {
+          "rank": 26,
           "showId": "apple-1183662640",
           "showTitle": "声东击西",
           "host": "ETW Studio",
@@ -261,25 +243,16 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%A3%B0%E4%B8%9C%E5%87%BB%E8%A5%BF/id1183662640?uo=2"
         },
         {
-          "rank": 29,
-          "showId": "apple-1256399960",
-          "showTitle": "故事FM",
-          "host": "寇爱哲",
+          "rank": 27,
+          "showId": "apple-1846847443",
+          "showTitle": "摸鱼早报",
+          "host": "夏昂",
           "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%95%85%E4%BA%8Bfm/id1256399960?uo=2"
+          "category": "商业财经",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%91%B8%E9%B1%BC%E6%97%A9%E6%8A%A5/id1846847443?uo=2"
         },
         {
-          "rank": 30,
-          "showId": "apple-1675204249",
-          "showTitle": "霓达故事",
-          "host": "霓达播客NidaMedia",
-          "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E9%9C%93%E8%BE%BE%E6%95%85%E4%BA%8B/id1675204249?uo=2"
-        },
-        {
-          "rank": 31,
+          "rank": 28,
           "showId": "apple-1488439861",
           "showTitle": "TSP怪奇档案",
           "host": "TSP怪奇档案",
@@ -288,13 +261,40 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/tsp%E6%80%AA%E5%A5%87%E6%A1%A3%E6%A1%88/id1488439861?uo=2"
         },
         {
-          "rank": 32,
-          "showId": "apple-1512932915",
-          "showTitle": "来都来了 | 听了再走",
-          "host": "来都来了_",
+          "rank": 29,
+          "showId": "apple-793040690",
+          "showTitle": "Round Table China",
+          "host": "China Plus",
           "platform": "apple",
-          "category": "心理学",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%9D%A5%E9%83%BD%E6%9D%A5%E4%BA%86-%E5%90%AC%E4%BA%86%E5%86%8D%E8%B5%B0/id1512932915?uo=2"
+          "category": "人工智能",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/round-table-china/id793040690?uo=2"
+        },
+        {
+          "rank": 30,
+          "showId": "apple-1256399960",
+          "showTitle": "故事FM",
+          "host": "寇爱哲",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%95%85%E4%BA%8Bfm/id1256399960?uo=2"
+        },
+        {
+          "rank": 31,
+          "showId": "apple-1546599837",
+          "showTitle": "姜思达",
+          "host": "姜思达",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%A7%9C%E6%80%9D%E8%BE%BE/id1546599837?uo=2"
+        },
+        {
+          "rank": 32,
+          "showId": "apple-1675204249",
+          "showTitle": "霓达故事",
+          "host": "霓达播客NidaMedia",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E9%9C%93%E8%BE%BE%E6%95%85%E4%BA%8B/id1675204249?uo=2"
         },
         {
           "rank": 33,
@@ -307,15 +307,6 @@
         },
         {
           "rank": 34,
-          "showId": "apple-1546599837",
-          "showTitle": "姜思达",
-          "host": "姜思达",
-          "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%A7%9C%E6%80%9D%E8%BE%BE/id1546599837?uo=2"
-        },
-        {
-          "rank": 35,
           "showId": "apple-1523249117",
           "showTitle": "怡楽播客",
           "host": "怡楽播客",
@@ -324,25 +315,7 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%80%A1%E6%A5%BD%E6%92%AD%E5%AE%A2/id1523249117?uo=2"
         },
         {
-          "rank": 36,
-          "showId": "apple-1796650777",
-          "showTitle": "English Learning Podcast",
-          "host": "EnglishPod",
-          "platform": "apple",
-          "category": "人工智能",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/english-learning-podcast/id1796650777?uo=2"
-        },
-        {
-          "rank": 37,
-          "showId": "apple-1682160500",
-          "showTitle": "思文，败类",
-          "host": "思文败类",
-          "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%80%9D%E6%96%87-%E8%B4%A5%E7%B1%BB/id1682160500?uo=2"
-        },
-        {
-          "rank": 38,
+          "rank": 35,
           "showId": "apple-1596363758",
           "showTitle": "黑猫侦探社",
           "host": "黑猫侦探社",
@@ -351,7 +324,16 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E9%BB%91%E7%8C%AB%E4%BE%A6%E6%8E%A2%E7%A4%BE/id1596363758?uo=2"
         },
         {
-          "rank": 39,
+          "rank": 36,
+          "showId": "apple-1512932915",
+          "showTitle": "来都来了 | 听了再走",
+          "host": "来都来了_",
+          "platform": "apple",
+          "category": "心理学",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%9D%A5%E9%83%BD%E6%9D%A5%E4%BA%86-%E5%90%AC%E4%BA%86%E5%86%8D%E8%B5%B0/id1512932915?uo=2"
+        },
+        {
+          "rank": 37,
           "showId": "apple-1726135306",
           "showTitle": "自习室 STUDY ROOM",
           "host": "不好惹的娃娃脸",
@@ -360,13 +342,31 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%87%AA%E4%B9%A0%E5%AE%A4-study-room/id1726135306?uo=2"
         },
         {
-          "rank": 40,
+          "rank": 38,
+          "showId": "apple-1682160500",
+          "showTitle": "思文，败类",
+          "host": "思文败类",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%80%9D%E6%96%87-%E8%B4%A5%E7%B1%BB/id1682160500?uo=2"
+        },
+        {
+          "rank": 39,
           "showId": "apple-520986449",
           "showTitle": "潘吉Jenny告诉你|学英语聊美国",
           "host": "Jenny",
           "platform": "apple",
           "category": "英语学习",
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%BD%98%E5%90%89jenny%E5%91%8A%E8%AF%89%E4%BD%A0-%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%81%8A%E7%BE%8E%E5%9B%BD/id520986449?uo=2"
+        },
+        {
+          "rank": 40,
+          "showId": "apple-1796650777",
+          "showTitle": "English Learning Podcast",
+          "host": "EnglishPod",
+          "platform": "apple",
+          "category": "人工智能",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/english-learning-podcast/id1796650777?uo=2"
         },
         {
           "rank": 41,
@@ -379,21 +379,21 @@
         },
         {
           "rank": 42,
+          "showId": "apple-1523445987",
+          "showTitle": "生人勿近",
+          "host": "春典",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%94%9F%E4%BA%BA%E5%8B%BF%E8%BF%91/id1523445987?uo=2"
+        },
+        {
+          "rank": 43,
           "showId": "apple-1845527581",
           "showTitle": "得体广播站",
           "host": "王三333",
           "platform": "apple",
           "category": "生活娱乐",
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%BE%97%E4%BD%93%E5%B9%BF%E6%92%AD%E7%AB%99/id1845527581?uo=2"
-        },
-        {
-          "rank": 43,
-          "showId": "apple-1620123449",
-          "showTitle": "燕外之意",
-          "host": "燕外之意",
-          "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%87%95%E5%A4%96%E4%B9%8B%E6%84%8F/id1620123449?uo=2"
         },
         {
           "rank": 44,
@@ -406,24 +406,33 @@
         },
         {
           "rank": 45,
-          "showId": "apple-1523445987",
-          "showTitle": "生人勿近",
-          "host": "春典",
+          "showId": "apple-1620123449",
+          "showTitle": "燕外之意",
+          "host": "燕外之意",
           "platform": "apple",
           "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%94%9F%E4%BA%BA%E5%8B%BF%E8%BF%91/id1523445987?uo=2"
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%87%95%E5%A4%96%E4%B9%8B%E6%84%8F/id1620123449?uo=2"
         },
         {
           "rank": 46,
-          "showId": "apple-1695710264",
-          "showTitle": "脑袋空空 empty mind",
-          "host": "生龙活虎的七七",
+          "showId": "apple-1697309319",
+          "showTitle": "落日之后",
+          "host": "根号乙，Gold_金龙鱼",
           "platform": "apple",
-          "category": "哲学思维",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%84%91%E8%A2%8B%E7%A9%BA%E7%A9%BA-empty-mind/id1695710264?uo=2"
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%90%BD%E6%97%A5%E4%B9%8B%E5%90%8E/id1697309319?uo=2"
         },
         {
           "rank": 47,
+          "showId": "apple-1194425580",
+          "showTitle": "洪恩故事",
+          "host": "洪恩完美未来教育",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%B4%AA%E6%81%A9%E6%95%85%E4%BA%8B/id1194425580?uo=2"
+        },
+        {
+          "rank": 48,
           "showId": "apple-1577896182",
           "showTitle": "不把天聊si",
           "host": "我要WhatYouNeed",
@@ -432,31 +441,22 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E6%8A%8A%E5%A4%A9%E8%81%8Asi/id1577896182?uo=2"
         },
         {
-          "rank": 48,
-          "showId": "apple-1581376691",
-          "showTitle": "给女孩的商业第一课",
-          "host": "闪光少女斯斯",
-          "platform": "apple",
-          "category": "商业财经",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%BB%99%E5%A5%B3%E5%AD%A9%E7%9A%84%E5%95%86%E4%B8%9A%E7%AC%AC%E4%B8%80%E8%AF%BE/id1581376691?uo=2"
-        },
-        {
           "rank": 49,
-          "showId": "apple-1752639453",
-          "showTitle": "小Lin说",
-          "host": "小Lin说",
+          "showId": "apple-1695710264",
+          "showTitle": "脑袋空空 empty mind",
+          "host": "生龙活虎的七七",
           "platform": "apple",
-          "category": "投资经济",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%B0%8Flin%E8%AF%B4/id1752639453?uo=2"
+          "category": "哲学思维",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%84%91%E8%A2%8B%E7%A9%BA%E7%A9%BA-empty-mind/id1695710264?uo=2"
         },
         {
           "rank": 50,
-          "showId": "apple-1697309319",
-          "showTitle": "落日之后",
-          "host": "根号乙，Gold_金龙鱼",
+          "showId": "apple-1488080680",
+          "showTitle": "谐星聊天会",
+          "host": "单立人喜剧",
           "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%90%BD%E6%97%A5%E4%B9%8B%E5%90%8E/id1697309319?uo=2"
+          "category": "人物访谈",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%B0%90%E6%98%9F%E8%81%8A%E5%A4%A9%E4%BC%9A/id1488080680?uo=2"
         }
       ]
     },
@@ -586,15 +586,6 @@
         },
         {
           "rank": 14,
-          "showId": "apple-1559695855",
-          "showTitle": "知行小酒馆",
-          "host": "有知有行",
-          "platform": "apple",
-          "category": "人工智能",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%9F%A5%E8%A1%8C%E5%B0%8F%E9%85%92%E9%A6%86/id1559695855?uo=2"
-        },
-        {
-          "rank": 15,
           "showId": "apple-1770731694",
           "showTitle": "重重电波",
           "host": "小烘、王王",
@@ -603,22 +594,31 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E9%87%8D%E9%87%8D%E7%94%B5%E6%B3%A2/id1770731694?uo=2"
         },
         {
-          "rank": 16,
-          "showId": "apple-1794422481",
-          "showTitle": "资讯早7点",
-          "host": "王子Wz",
+          "rank": 15,
+          "showId": "apple-1559695855",
+          "showTitle": "知行小酒馆",
+          "host": "有知有行",
           "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%B5%84%E8%AE%AF%E6%97%A97%E7%82%B9/id1794422481?uo=2"
+          "category": "人工智能",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E7%9F%A5%E8%A1%8C%E5%B0%8F%E9%85%92%E9%A6%86/id1559695855?uo=2"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "showId": "apple-1615939013",
           "showTitle": "半拿铁 | 商业沉浮录",
           "host": "潇磊&刘飞",
           "platform": "apple",
           "category": "科技数码",
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E5%8D%8A%E6%8B%BF%E9%93%81-%E5%95%86%E4%B8%9A%E6%B2%89%E6%B5%AE%E5%BD%95/id1615939013?uo=2"
+        },
+        {
+          "rank": 17,
+          "showId": "apple-1433530822",
+          "showTitle": "无聊斋",
+          "host": "教主_单口喜剧",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%97%A0%E8%81%8A%E6%96%8B/id1433530822?uo=2"
         },
         {
           "rank": 18,
@@ -631,12 +631,12 @@
         },
         {
           "rank": 19,
-          "showId": "apple-1433530822",
-          "showTitle": "无聊斋",
-          "host": "教主_单口喜剧",
+          "showId": "apple-1794422481",
+          "showTitle": "资讯早7点",
+          "host": "王子Wz",
           "platform": "apple",
           "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%97%A0%E8%81%8A%E6%96%8B/id1433530822?uo=2"
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%B5%84%E8%AE%AF%E6%97%A97%E7%82%B9/id1794422481?uo=2"
         },
         {
           "rank": 20,
@@ -658,6 +658,15 @@
         },
         {
           "rank": 22,
+          "showId": "apple-1771248028",
+          "showTitle": "不吱声",
+          "host": "不吱声的三多",
+          "platform": "apple",
+          "category": "社会观察",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%90%B1%E5%A3%B0/id1771248028?uo=2"
+        },
+        {
+          "rank": 23,
           "showId": "apple-1770713549",
           "showTitle": "西西弗高速",
           "host": "西西弗高速",
@@ -666,22 +675,13 @@
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E8%A5%BF%E8%A5%BF%E5%BC%97%E9%AB%98%E9%80%9F/id1770713549?uo=2"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "showId": "apple-1482731836",
           "showTitle": "文化有限",
           "host": "文化有限",
           "platform": "apple",
           "category": "科技数码",
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%96%87%E5%8C%96%E6%9C%89%E9%99%90/id1482731836?uo=2"
-        },
-        {
-          "rank": 24,
-          "showId": "apple-1771248028",
-          "showTitle": "不吱声",
-          "host": "不吱声的三多",
-          "platform": "apple",
-          "category": "社会观察",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%90%B1%E5%A3%B0/id1771248028?uo=2"
         },
         {
           "rank": 25,
@@ -694,12 +694,12 @@
         },
         {
           "rank": 26,
-          "showId": "xmly-39304323",
-          "showTitle": "足球咖啡馆 Football Café Podcast",
-          "host": "冯球必侃、凌子Finnie凌子",
+          "showId": "xmly-51554220",
+          "showTitle": "英超无双丨英超20队球迷共同的播客节目",
+          "host": "足球无双主播_老A",
           "platform": "ximalaya",
           "category": "体育运动",
-          "originalUrl": "https://www.ximalaya.com/album/39304323"
+          "originalUrl": "https://www.ximalaya.com/album/51554220"
         },
         {
           "rank": 27,
@@ -712,12 +712,12 @@
         },
         {
           "rank": 28,
-          "showId": "xmly-51554220",
-          "showTitle": "英超无双丨英超20队球迷共同的播客节目",
-          "host": "足球无双主播_老A",
+          "showId": "xmly-39304323",
+          "showTitle": "足球咖啡馆 Football Café Podcast",
+          "host": "冯球必侃、凌子Finnie凌子",
           "platform": "ximalaya",
           "category": "体育运动",
-          "originalUrl": "https://www.ximalaya.com/album/51554220"
+          "originalUrl": "https://www.ximalaya.com/album/39304323"
         },
         {
           "rank": 29,
@@ -766,21 +766,21 @@
         },
         {
           "rank": 34,
-          "showId": "apple-1846847443",
-          "showTitle": "摸鱼早报",
-          "host": "夏昂",
-          "platform": "apple",
-          "category": "商业财经",
-          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%91%B8%E9%B1%BC%E6%97%A9%E6%8A%A5/id1846847443?uo=2"
-        },
-        {
-          "rank": 35,
           "showId": "apple-1575323064",
           "showTitle": "正经叭叭",
           "host": "惊讶喜剧",
           "platform": "apple",
           "category": "生活娱乐",
           "originalUrl": "https://podcasts.apple.com/cn/podcast/%E6%AD%A3%E7%BB%8F%E5%8F%AD%E5%8F%AD/id1575323064?uo=2"
+        },
+        {
+          "rank": 35,
+          "showId": "apple-1809736974",
+          "showTitle": "你，静不下来",
+          "host": "李静",
+          "platform": "apple",
+          "category": "人工智能",
+          "originalUrl": "https://podcasts.apple.com/cn/podcast/%E4%BD%A0-%E9%9D%99%E4%B8%8D%E4%B8%8B%E6%9D%A5/id1809736974?uo=2"
         },
         {
           "rank": 36,
